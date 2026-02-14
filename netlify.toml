@@ -1,0 +1,27 @@
+[[redirects]]
+from = "https://*--*.netlify.app/*"
+to = "https://sorvo.store/:splat"
+status = 301
+force = true
+
+[[redirects]]
+from = "https://*--sorvo.netlify.app/*"
+to = "https://sorvo.store/:splat"
+status = 301
+force = true
+
+[[redirects]]
+from = "https://*.netlify.app/*"
+to = "https://sorvo.store/:splat"
+status = 301
+force = true
+
+[build]
+command = "npx next build"
+publish = ".next"
+
+[build.environment]
+NODE_VERSION = "20"
+
+[[plugins]]
+package = "@netlify/plugin-nextjs"
